@@ -1,2 +1,2 @@
-# AI_REALISM_ENGINE 档案待迁移
-阶段/历史/架构/成果/问题/接手说明：第二三阶段逐项补，证据不足标部分完成。
+# AI REALISM ENGINE
+唯一正式仓库ai-realism-engine私有。ComfyUI SDXL InstantID FaceDetailer，活人感硬标准，LoRA身份集不足未训练不拿博主图，TASK-004布局昏暗全身。版本独立缺陷编号新旧对比验收进稳定版。
