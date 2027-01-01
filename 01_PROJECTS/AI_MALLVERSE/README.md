@@ -1,7 +1,24 @@
-# AI MALLVERSE
-启动豆包工作模式，2026-12-31审计接管。目标Three.js第一人称AI商业综合体+FastAPI/SQLite+ARIA，个人代表作边做边发。
-历史UE5冻结审计约50%；A修P0回归30/30导航6/6；B视觉；C四业态真街景128FPS draw282；D真商品鞋墙60格ARIA线框draw260；E照片贴图HDRI待开工。
-架构E:\抖音创作\AI_MALLVERSE world.js 07_Documentation PHASE_A-D_REPORT PHASE_E_TASK Ollama未接。
-缺口橱窗偏暗方块拼无真实贴图HDRI人物LLM未接。失败自评偏高假tool_calls导航穿中庭扶梯反否定词失效。
-接手读PHASE_D_REPORT与PHASE_E_TASK派豆包E验收回归导航draw帧率截图。
-完整性历史部分决策架构路径成果已验证代码部分未解决保留Skill可执行GitHub同步。
+# AI MALLVERSE — 能走进去、能对话的 AI 商场
+
+**独立仓库（完整代码）**：https://github.com/zhengtian0055-debug/ai-mallverse （公开，main）
+**完整八段讲解**：[EXPLAINED.md](EXPLAINED.md)
+
+你在浏览器里走进一座两层楼的商场：WASD 走动看店，输入一句话（“无人机在哪”“两千以内不要耳机”），导购 ARIA 用数据库里的真实事实回答，并在地面画出青色导航线。答案不允许瞎编——决策者是规则引擎，工具层把能力锁死，大模型（未装）只做润色且数字对不上就退回原文。
+
+![中庭](images/phase_e_atrium.png)
+
+## 当前状态（阶段 E 已验收，2026-12-31）
+
+- 8 家店、12 件商品（SQLite 种子数据）；Three.js r160 纯代码建楼，无外部模型文件
+- 中庭 draw call 226、三角形 84,734、144 FPS @ renderScale 1.00（vsync 上限）
+- 30 句中文问法回归 30/30；6 条导航 6/6（含跨层扶梯）
+- 阶段 A 修露馅点 → B 视觉密度 → C 四业态内装+真街景 → D 真商品低模+鞋墙机位 → E 程序化贴图+程序化环境光+材质共享池
+- 未做：Ollama 未装（阶段 F 任务书已写）、实拍贴图/HDRI、真人 NPC、交易链路；UE5 线只有空目录，已冻结
+
+## 怎么跑
+
+见独立仓库 README 的快速运行（FastAPI + uvicorn，8000 端口，浏览器打开即逛）。
+
+## 诚实缺口
+
+商品仍是低模方块拼；贴图与环境光是程序生成不是实拍；鞋墙机位只看全 20/30 格；帧率真实上限被 vsync 挡住测不出。细节见独立仓库 `07_Documentation/PHASE_E_REPORT.md`。
