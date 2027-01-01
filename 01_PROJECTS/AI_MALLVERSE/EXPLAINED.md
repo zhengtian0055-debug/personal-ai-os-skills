@@ -18,3 +18,11 @@ Three.js还能做产品展示/展厅;FastAPI还能做任何网站后台。
 
 ![流程图](images/flow.svg)
 > 真实效果截图在本地电脑项目目录，待同步进仓库 images/ 后替换本流程图位置展示。
+
+### 细节补充（实际文件核实）
+- 根目录 E:\抖音创作\AI_MALLVERSE，01_Design/02_Blender/03_Unreal 为空，UE5只有目录名无工程。
+- Three.js r160 单文件 vendor/，world.js 1659行代码算几何，无外部模型；index.html 50行 main.js 546行。
+- FastAPI+uvicorn 8000端口8接口；SQLite data/mallverse.db 20KB 存8店12商品；agent.py 534行规则引擎，tools.py 403行6工具。
+- 没有MCP、不是LLM Agent、没有云；Ollama未装 llm.available=false，润色后 _facts_ok 校验数字。
+- 性能：draw call 226、8.47万三角面、144FPS@缩放1.00；30句回归全过、6条导航验证。
+- 已具备/配置可开/需二开/做不到四分法见上文第四段；真实截图六张固定机位1925x993在本地待同步。

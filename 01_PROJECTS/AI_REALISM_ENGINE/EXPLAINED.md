@@ -18,3 +18,8 @@ ComfyUI还能做AI视频、产品图、动画。
 
 ![流程图](images/flow.svg)
 > 真实效果截图在本地电脑项目目录，待同步进仓库 images/ 后替换本流程图位置展示。
+
+### 细节补充
+- ComfyUI v0.7.0 Python3.12 torch2.6 cu124 RealVisXL V5.0，启动带 --lowvram --reserve-vram 0.5。
+- TASK-002 A58/B60未过75；TASK-003 G4 luma82.3颗粒σ3.69达标构图中心49.8-55.5压不到左三分线。
+- reference空、LoRA未训、8199 API只绑本机；私有仓库 ai-realism-engine。
