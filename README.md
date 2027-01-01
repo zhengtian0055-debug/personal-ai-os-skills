@@ -1,9 +1,21 @@
-# Personal AI OS Skills
-李正天个人AI操作系统与项目资产索引。五大项目商场校园衣橱真实感英语记录空间。
-七仓库：personal-ai-os-skills公开15文件，ai-realism-engine私有6，ai-studio-workbench公开87，seaside短片27，ai-short-drama-kit4，job-profile10，homework4。
-入口PROJECT_INDEX.md，各项目01_PROJECTS，Skill skills/SKILL.md。区分原始记录历史摘要AI推断待补充，私人脱敏。
-## 架构与复现
-读AI-COLLABORATION-WORKFLOW、3D-RECONSTRUCTION-PIPELINE、AI-REALISM-ENGINE、AI-STUDIO-WORKBENCH、PROJECT_INDEX、AI_HANDOFF。资产包06_ASSET_PACKAGES待逐项补真实文件不造空包。隐私脱敏私有不公开。
+# Personal AI OS Skills — 李正天的习惯库
+一句话：李正天用 AI 做事的全部习惯、项目和文件包都在这里，别的 AI 拿上就能按他的方式干活。
 
-## Skills 索引（每个都有简介+文件包，拿上可复用）
-- [Muse主做·本地辅助文件桥](02_SKILLS/muse-main-claude-aux/README.md)：云端定版验收、本地批量量测，含 SKILL.md、派发/交回模板、衣橱实例。
+## 他的习惯（全部概括）
+1. 先答复再执行：问了先回结论，执行先说在做什么，做完再汇报，不闷头消失。
+2. 直接真实：先给结论，敢说难听实话，不空夸、不堆术语、财报大白话。
+3. 要产物不要计划：能做就做出来看，样片清单文件先行，方法论靠后。
+4. 审美他把关：日常抓拍>写真摆拍，活人感、眼神有落点、表情有原因，文案中国人口语味不悲情不口号。
+5. 额度先问：生成图片视频先报张数等点头，确认数是上限；本地免费批量优先。
+6. 不虚构：进度、数据、经历、训练都不能编；截图不是训练，摘要不是档案，只看封面就标封面。
+7. 分工：Muse 主做审美定版验收，本地 Claude 辅助批量量测，豆包做中文小任务；数据必须真正喂回下一轮，只看摘要不算协作，没帮到直说。
+8. 暂停就停：他说休息暂停就停派发，等他说继续；发布最后一键他本人，不自动登录发布。
+9. 被看见：样品要展示，项目边做边发，GitHub 首页3分钟看懂工具、协同、状态。
+10. 学习一次一个小问题：先原理再案例最后动手，给产物和验收标准。
+11. 主动推送：有新动向主动发，信息量大有利于成长，成果发聊天不让他翻工作台。
+12. 隐私边界：私人档案私有，公开只脱敏，不上传密钥照片GPS，私有仓库不擅自公开。
+
+## 文件包索引
+- 02_SKILLS/muse-main-claude-aux：Muse主做·本地辅助文件桥（简介+SKILL+模板+衣橱实例）
+- AI-COLLABORATION-WORKFLOW.md 多AI协同 / 3D-RECONSTRUCTION-PIPELINE.md 无人机建模 / AI-REALISM-ENGINE.md 本地真实人像 / AI-STUDIO-WORKBENCH.md AI视频工作台
+- 01_PROJECTS 五大项目档案 / PROJECT_INDEX.md 七仓库索引 / AI_HANDOFF.md 新AI接手
